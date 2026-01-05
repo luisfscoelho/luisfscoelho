@@ -1,13 +1,13 @@
-# Hi, I'm Luis Fernando Santana Coelho 👋
+# Hi, I'm Luis Coelho 👋
 
 ### Fullstack Software Engineer | React, Node.js & TypeScript
 
-[cite_start]I am a software developer with over 5 years of experience specializing in web development[cite: 4]. [cite_start]Currently, I work as a Fullstack Engineer at Climatempo, where I architect and develop B2B SaaS solutions and complex data visualization systems[cite: 18, 19, 20].
+I am a software developer with over 5 years of experience specializing in web development. Currently, I work as a Fullstack Engineer at Climatempo, where I architect and develop B2B SaaS solutions and complex data visualization systems.
 
-- [cite_start]🌍 Based in Brazil 🇧🇷 
-- [cite_start]💼 +5 years of experience in Web Development [cite: 4]
-- [cite_start]🎓 English Level: B2 [cite: 27]
-- [cite_start]🛠️ Specialized in: React, Next.js, Node.js, and Data Visualization (Leaflet/Highcharts) [cite: 6, 9, 20]
+- 🌍 Based in Brazil 🇧🇷 
+- 💼 +5 years of experience in Web Development
+- 🎓 English Level: B2
+- 🛠️ Specialized in: React, Next.js, Node.js, and Data Visualization (Leaflet/Highcharts)
 
 ---
 
@@ -33,4 +33,4 @@
 ---
 
 ### 📫 Connect with me:
-[LinkedIn](https://linkedin.com/in/SEU-LINK) | [cite_start][Email](mailto:luis.fs.coelho@proton.me)
+[LinkedIn](https://www.linkedin.com/in/lfcoelho)
